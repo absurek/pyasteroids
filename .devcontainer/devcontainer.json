@@ -1,0 +1,22 @@
+{
+  "name": "PyAsteroids",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "go.toolsManagement.autoUpdate": true,
+        "python.defaultInterpreterPath": "/usr/local/bin/python3"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "golang.go"
+      ]
+    }
+  },
+  "postCreateCommand": "go version && python3 --version",
+  "remoteUser": "root"
+}
